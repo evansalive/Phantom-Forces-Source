@@ -1,7 +1,7 @@
 okay so here's the (largely unmodified source code) for the 06-12-2026 (DD-MM-YY) build of phantom forces.
 
 things i modified:
-- the server (obviously, otherwise the game wouldnt work)
+- the server (obviously, otherwise the game wouldnt work. server is mostly AI coded :P)
 - ReplicationObject (i added a Hz cap to the replication, it used to run every frame)
 - some misc modules for compatibility
 - the JUGGUN's v1.firesoundid (i made it actually play a sound, to revert it just use the ChainSAW's soundid)
