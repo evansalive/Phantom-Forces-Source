@@ -13,7 +13,7 @@ things that aren't finished:
 
 this is a very rough reconstruction of the game, honestly wasn't willing to faithfully reconstruct the original module folder structure so i just put everything in ClientModules.
 
-all credits go to StyLis Studios and the Phantom Forces devs
+all credits go to StyLiS Studios and the Phantom Forces devs
 if you wanna contact me in terms of taking it down: just take it down, i won't reupload it
 
 i honestly just wanted to get a custom phantom forces running and all the current sources out there kinda suck so i guess im doing the community a favor here lmao
